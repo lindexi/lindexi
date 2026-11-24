@@ -1,8 +1,8 @@
 ---
 title: "WPF 和 Avalonia 在 XAML 里给字典填充值的简单写法"
 author: lindexi
-date: 2026-11-23 20:37:33 +0800
-CreateTime: 2026-11-23 20:37:39 +0800
+date: 2026-11-24 7:14:40 +0800
+CreateTime: 2026/11/24 07:14:40
 categories: WPF Avalonia
 ---
 
@@ -10,6 +10,8 @@ categories: WPF Avalonia
 
 <!--more-->
 
+
+<!-- CreateTime:2026/11/24 07:14:40 -->
 
 <!-- 发布 -->
 <!-- 博客 -->
