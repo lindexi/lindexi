@@ -1,7 +1,7 @@
 ---
 title: "win10 uwp 使用 AppCenter 自动构建"
 author: lindexi
-date: 2024-8-6 20:43:36 +0800
+date: 2026-12-3 14:30:10 +0800
 CreateTime: 2018/11/19 15:29:34
 categories: UWP DevOps AzureDevOps
 ---
@@ -15,6 +15,8 @@ categories: UWP DevOps AzureDevOps
 <!-- CreateTime:2018/11/19 15:29:34 -->
 
 <!-- 标签：uwp,DevOps,AzureDevOps -->
+
+现在这个 appcenter 已经停用了，本文内容已失效
 
 首先打开 [https://appcenter.ms/](https://appcenter.ms/) 使用微软的账号或 github 账号登陆
 
