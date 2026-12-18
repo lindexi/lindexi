@@ -1,8 +1,8 @@
 ---
 title: "dotnet 使用 SuppressGCTransition 提升本机调用性能原理"
 author: lindexi
-date: 2026-12-10 21:29:59 +0800
-CreateTime: 2026-12-10 20:48:36 +0800
+date: 2026-12-11 8:59:51 +0800
+CreateTime: 2026/12/11 07:09:45
 categories: dotnet
 ---
 
@@ -10,6 +10,8 @@ categories: dotnet
 
 <!--more-->
 
+
+<!-- CreateTime:2026/12/11 07:09:45 -->
 
 <!-- 发布 -->
 <!-- 博客 -->
@@ -292,7 +294,5 @@ if (thread->PreemptiveGCDisabled())
 -  [SuppressGCTransition](https://minidump.net/suppressgctransition-b9a8a774edbd/#top )
 
 - [SuppressGCTransitionAttribute Class (System.Runtime.InteropServices) - Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/api/system.runtime.interopservices.suppressgctransitionattribute?view=net-10.0 )
-
-- [SuppressGCTransition. Deep-dive into the SuppressGCTransition… - by Kevin Gosse - Medium](https://kevingosse.medium.com/suppressgctransition-b9a8a774edbd )
 
 更多技术博客，请参阅 [博客导航](https://blog.lindexi.com/post/%E5%8D%9A%E5%AE%A2%E5%AF%BC%E8%88%AA.html )

@@ -1,7 +1,7 @@
 ---
 title: "dotnet DirectX 通过可等待交换链降低输入渲染延迟"
 author: lindexi
-date: 2026-3-5 14:14:6 +0800
+date: 2026-12-18 9:32:0 +0800
 CreateTime: 2026/02/26 07:13:28
 categories: C# D2D DirectX Vortice Direct2D
 ---
@@ -1328,3 +1328,7 @@ git pull origin db627230f9d565b3b6839a978582f872bcbacfd5
 ```
 
 获取代码之后，进入 DirectX/D2D/JecekelbereLaiwharhowhelli 文件夹，即可获取到源代码
+
+补充：
+
+在 VR 领域还有 Late Latching（延迟锁存 / 晚锁存） 的概念
