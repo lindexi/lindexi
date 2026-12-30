@@ -1,8 +1,8 @@
 ---
 title: "dotnet WPF 使用 LdrRegisterDllNotification 监听并卸载注入进程的 DLL 模块"
 author: lindexi
-date: 2026-12-29 15:54:55 +0800
-CreateTime: 2026-12-29 15:51:0 +0800
+date: 2026-12-30 7:29:25 +0800
+CreateTime: 2026/12/30 07:29:25
 categories: WPF dotnet
 ---
 
@@ -10,6 +10,8 @@ categories: WPF dotnet
 
 <!--more-->
 
+
+<!-- CreateTime:2026/12/30 07:29:25 -->
 
 <!-- 发布 -->
 <!-- 博客 -->
